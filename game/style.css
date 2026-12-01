@@ -1,0 +1,35 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #06283d;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#wrap {
+  text-align: center;
+}
+
+#sea {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  border: 3px solid #c9a227;
+  border-radius: 6px;
+  background: #0b3d5c;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  cursor: crosshair;
+}
+
+#hint {
+  color: #d8c98a;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  margin: 10px 0 0 0;
+}
